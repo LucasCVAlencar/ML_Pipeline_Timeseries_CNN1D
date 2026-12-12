@@ -1,0 +1,32 @@
+{
+  "DATA_TYPE": "csv",
+  "data_path": "data",
+  "file_pattern": "*.csv",
+  "time_column": "time_s",
+  "inputs": [
+    "input_1"
+  ],
+  "outputs": [
+    "target_1"
+  ],
+  "output_dir": "training_results",
+  "window_steps": 6,
+  "validation_fraction": 0.15,
+  "test_fraction": 0.15,
+  "seed": 42,
+  "sample_period_seconds": 1.0,
+  "training": {
+    "epochs": 100,
+    "patience": 10,
+    "batch_size": 64,
+    "learning_rate": 0.001,
+    "hidden_features": 128,
+    "dense_layer_sizes": [
+      128,
+      64
+    ],
+    "dropout": 0.1,
+    "temporal_kernel_size": 3,
+    "device": "auto"
+  }
+}
