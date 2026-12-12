@@ -6,12 +6,12 @@ from pathlib import Path
 import numpy as np
 import pandas as pd
 
-from generic.model import CNN1DSeriesPredictor
-from generic.services.normalization import apply_scalers, fit_scalers
-from generic.services.read_file import read_file
-from generic.services.set_creation import create_sets
-from generic.services.training import predict, train_model
-from generic.main_pipeline import run_pipeline
+from model import CNN1DSeriesPredictor
+from services.normalization import apply_scalers, fit_scalers
+from services.read_file import read_file
+from services.set_creation import create_sets
+from services.training import predict, train_model
+from main_pipeline import run_pipeline
 
 
 class GenericPipelineTests(unittest.TestCase):
